@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario: La Tristeza | Diccionario de las Emociones - Equipo 6</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="tema-tristeza">
+
+    <header>
+        <div class="insignia-superior">
+            CETis No. 54 "Guadalupe Victoria" • Especialidad: Programación • Grupo: 5° A
+        </div>
+        <h1>Formulario de Evaluación: La Tristeza</h1>
+        <div class="cintillo-movimiento">
+            Equipo 6 • Cuestionario sobre función adaptativa, llanto prosocial y aceptación • Tomo I UNAM (págs. 13–14)
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="introduce.html">Introducción</a></li>
+            <li><a href="enojo.html">1. Enojo</a></li>
+            <li><a href="sorpresa.html">2. Sorpresa</a></li>
+            <li><a href="tristeza.html">3. Tristeza</a></li>
+            <li><a href="miedo.html">4. Miedo</a></li>
+            <li><a href="conclusion.html">Conclusión</a></li>
+            <li><a href="biblio.html">Bibliografía</a></li>
+            <li><a href="opinion.html">Opinión</a></li>
+            <li><a href="formulario.html" class="activo">Formularios</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Cuestionario del Tema 3: La Tristeza (pp. 13–14)</h2>
+            <p>
+                Completa este formulario dedicado a <strong>La Tristeza</strong>. Tus respuestas se enviarán directamente 
+                al panel y correo registrado por el <strong>Equipo 6</strong> mediante Formspree.
+            </p>
+
+            <form class="formulario-evaluacion" action="https://formspree.io/f/xqpbzdop" method="POST">
+                <input type="hidden" name="_subject" value="Formulario Tema 3: La Tristeza - Equipo 6">
+                <input type="hidden" name="Emocion_Evaluada" value="3. La Tristeza (págs. 13-14)">
+
+                <div class="bloque-dos-columnas" style="margin: 0 0 6px 0; gap: 18px;">
+                    <div class="campo-form" style="margin-bottom: 12px;">
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="Nombre" placeholder="Ej. Carlos Hernández" required>
+                    </div>
+                    <div class="campo-form" style="margin-bottom: 12px;">
+                        <label for="correo">Correo electrónico:</label>
+                        <input type="email" id="correo" name="email" placeholder="correo@ejemplo.com" required>
+                    </div>
+                </div>
+
+                <div class="bloque-dos-columnas" style="margin: 0 0 6px 0; gap: 18px;">
+                    <div class="campo-form" style="margin-bottom: 12px;">
+                        <label for="grupo">Grupo o perfil (Docente / Estudiante):</label>
+                        <input type="text" id="grupo" name="Grupo_o_Perfil" placeholder="Ej. 5° A Programación / Docente" required>
+                    </div>
+                    <div class="campo-form" style="margin-bottom: 12px;">
+                        <label for="apoyo">Cuando estás triste, ¿a quién acudes principalmente?</label>
+                        <select id="apoyo" name="Red_de_Apoyo" required>
+                            <option value="">-- Selecciona una opción --</option>
+                            <option value="Amigos cercanos">Amigos cercanos</option>
+                            <option value="Familiares">Familiares</option>
+                            <option value="Prefiero reflexionar a solas primero">Prefiero reflexionar a solas primero</option>
+                            <option value="Orientación psicológica">Orientación o apoyo profesional</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="campo-form">
+                    <label for="pregunta1">1. ¿Cuál es la función psicológica principal de la tristeza según el Tomo I de la UNAM?</label>
+                    <select id="pregunta1" name="Pregunta_1_Funcion" required>
+                        <option value="">-- Elige tu respuesta --</option>
+                        <option value="Invitar a la reflexión y ayudar a superar pérdidas o desilusiones">Invitar a la reflexión y ayudar a superar pérdidas o desilusiones</option>
+                        <option value="Preparar los músculos para huir de un peligro físico">Preparar los músculos para huir de un peligro físico</option>
+                        <option value="Impedir cualquier tipo de aprendizaje">Impedir cualquier tipo de aprendizaje</option>
+                    </select>
+                </div>
+
+                <div class="campo-form">
+                    <label for="pregunta2">2. ¿Qué efecto social cumple el llanto humano en quienes lo presencian?</label>
+                    <select id="pregunta2" name="Pregunta_2_Llanto" required>
+                        <option value="">-- Elige tu respuesta --</option>
+                        <option value="Despierta empatía y disminuye el enojo o agresividad en los demás">Despierta empatía y disminuye el enojo o agresividad en los demás</option>
+                        <option value="Aumenta la furia de quienes observan">Aumenta la furia de quienes observan</option>
+                        <option value="No tiene ninguna función social">No tiene ninguna función social</option>
+                    </select>
+                </div>
+
+                <div class="campo-form">
+                    <label>3. ¿Qué estrategias saludables aplicas para regular la tristeza? (Marca las que apliquen):</label>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 8px;">
+                        <label style="background: #ffffff; padding: 10px 14px; border-radius: 10px; border: 1px solid #cbd5e1; font-weight: normal; color: #1e293b; cursor: pointer;">
+                            <input type="checkbox" name="Estrategias" value="Aceptar la emoción sin juzgarla"> Aceptar la emoción sin juzgarla
+                        </label>
+                        <label style="background: #ffffff; padding: 10px 14px; border-radius: 10px; border: 1px solid #cbd5e1; font-weight: normal; color: #1e293b; cursor: pointer;">
+                            <input type="checkbox" name="Estrategias" value="Hablar de lo que me preocupa"> Hablar de lo que me preocupa
+                        </label>
+                        <label style="background: #ffffff; padding: 10px 14px; border-radius: 10px; border: 1px solid #cbd5e1; font-weight: normal; color: #1e293b; cursor: pointer;">
+                            <input type="checkbox" name="Estrategias" value="Escuchar música o escribir"> Escuchar música o escribir
+                        </label>
+                        <label style="background: #ffffff; padding: 10px 14px; border-radius: 10px; border: 1px solid #cbd5e1; font-weight: normal; color: #1e293b; cursor: pointer;">
+                            <input type="checkbox" name="Estrategias" value="Buscar soluciones paso a paso"> Buscar soluciones paso a paso
+                        </label>
+                    </div>
+                </div>
+
+                <div class="campo-form">
+                    <label for="reflexion">4. ¿Por qué consideras importante no reprimir la tristeza cuando enfrentamos una pérdida o fracaso?</label>
+                    <textarea id="reflexion" name="Reflexion_Tristeza" rows="3" placeholder="Escribe tu reflexión aquí..." required></textarea>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                    <button type="submit" class="btn-enviar">📨 Enviar Formulario de la Tristeza</button>
+                    <button type="reset" class="btn-filtro">Limpiar Campos</button>
+                </div>
+            </form>
+        </section>
+
+        <div class="apartado-regreso-indice">
+            <h3>Navegación de Formularios y Contenido</h3>
+            <p>Regresa al tema de la Tristeza o avanza al formulario del Miedo:</p>
+            <a href="tristeza.html" class="boton-regresar-indice" style="margin-right: 10px;">⬅ Volver a Tema 3: Tristeza</a>
+            <a href="form-miedo.html" class="boton-regresar-indice">Ir a Formulario: Miedo ➡</a>
+        </div>
+    </main>
+
+    <footer>
+        <p><strong>CETis No. 54 "Guadalupe Victoria"</strong> | Especialidad: Programación | Grupo: 5° A | Equipo 6</p>
+        <p>Módulo: Construye aplicaciones Web | Formulario Temático 3: La Tristeza (Tomo I UNAM, págs. 13–14).</p>
+    </footer>
+
+</body>
+</html>

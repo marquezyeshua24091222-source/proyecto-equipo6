@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Diccionario de las Emociones - Equipo 6</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="tema-inicio">
+
+    <header>
+        <div class="insignia-superior">
+            CETis No. 54 "Guadalupe Victoria" • Especialidad: Programación • Grupo: 5° A
+        </div>
+        <h1>Diccionario de las Emociones (Tomo I)</h1>
+        <div class="cintillo-movimiento">
+            Equipo 6 • Proyecto Académico Web basado en la Gaceta UNAM • Módulo: Construye aplicaciones Web
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="activo">Inicio</a></li>
+            <li><a href="introduce.html">Introducción</a></li>
+            <li><a href="enojo.html">1. Enojo</a></li>
+            <li><a href="sorpresa.html">2. Sorpresa</a></li>
+            <li><a href="tristeza.html">3. Tristeza</a></li>
+            <li><a href="miedo.html">4. Miedo</a></li>
+            <li><a href="conclusion.html">Conclusión</a></li>
+            <li><a href="biblio.html">Bibliografía</a></li>
+            <li><a href="opinion.html">Opinión</a></li>
+            <li><a href="formulario.html">Formularios</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>1. Presentación e Índice de la Obra</h2>
+            <div class="bloque-dos-columnas">
+                <div>
+                    <p>
+                        Bienvenido al portal educativo interactivo desarrollado por el <strong>Equipo 6</strong> del grupo 
+                        <strong>5° A de Programación</strong> del <strong>CETis No. 54 "Guadalupe Victoria"</strong>. 
+                        Este sitio divulga el contenido de los primeros cuatro temas del <em>Diccionario de las emociones (Tomo I)</em>, 
+                        editado por la <strong>Gaceta UNAM</strong> y la Coordinación de Humanidades (páginas 9 a 17).
+                    </p>
+                    <p>
+                        Explora nuestras 10 secciones diseñadas con paletas cromáticas temáticas, fichas neurobiológicas, 
+                        pistas sonoras ambientales, cápsulas audiovisuales y formularios interactivos de evaluación.
+                    </p>
+                    <div style="margin-top: 18px;">
+                        <a href="introduce.html" class="boton-regresar-indice">Comenzar por la Introducción ➡</a>
+                    </div>
+                </div>
+
+                <figure class="marco-imagen">
+                    <img src="img/portada-diccionario.jpg" alt="Portada e Índice del Diccionario de las emociones Tomo I UNAM">
+                    <figcaption>
+                        Portada e Índice de referencia: Gaceta UNAM / Coordinación de Humanidades, 
+                        <em>Diccionario de las emociones, Tomo I</em>, pág. 1.
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>2. Explorador Interactivo de Emociones (Equipo 6)</h2>
+            <p>
+                Utiliza los botones de filtrado didáctico para agrupar las emociones asignadas a nuestro equipo o haz clic 
+                en cualquier tarjeta para ingresar a su apartado completo:
+            </p>
+
+            <div class="barra-filtros-didactica">
+                <button class="btn-filtro activo-filtro" onclick="filtrarEmociones('todas', this)">📚 Mostrar Todas (4)</button>
+                <button class="btn-filtro" onclick="filtrarEmociones('alerta', this)">⚡ Alerta y Supervivencia (Enojo y Miedo)</button>
+                <button class="btn-filtro" onclick="filtrarEmociones('adaptacion', this)">🧠 Atención y Duelo (Sorpresa y Tristeza)</button>
+            </div>
+
+            <div class="cuadricula-temas" id="contenedorTarjetas">
+                <!-- TEMA 1: ENOJO -->
+                <article class="tarjeta-tema borde-enojo" data-categoria="alerta">
+                    <div>
+                        <figure class="miniatura-tema">
+                            <img src="img/enojo.jpg" alt="Ilustración del Tema 1: El Enojo">
+                            <figcaption>Gaceta UNAM, Tomo I, págs. 9–10</figcaption>
+                        </figure>
+                        <span class="etiqueta-pagina">Tema 1 • Págs. 9–10</span>
+                        <h4>El Enojo</h4>
+                        <p>Reacción cerebral en 300 ms, ventana de 30 minutos, factores internos/externos y pasos de autocontrol.</p>
+                    </div>
+                    <a href="enojo.html" class="boton-link">Explorar Enojo ➡</a>
+                </article>
+
+                <!-- TEMA 2: SORPRESA -->
+                <article class="tarjeta-tema borde-sorpresa" data-categoria="adaptacion">
+                    <div>
+                        <figure class="miniatura-tema">
+                            <img src="img/sorpresa.jpg" alt="Ilustración del Tema 2: La Sorpresa">
+                            <figcaption>Gaceta UNAM, Tomo I, págs. 11–12</figcaption>
+                        </figure>
+                        <span class="etiqueta-pagina">Tema 2 • Págs. 11–12</span>
+                        <h4>La Sorpresa</h4>
+                        <p>Emoción neutra más breve, neuronas colinérgicas, acetilcolina y su función para impulsar la curiosidad.</p>
+                    </div>
+                    <a href="sorpresa.html" class="boton-link">Explorar Sorpresa ➡</a>
+                </article>
+
+                <!-- TEMA 3: TRISTEZA -->
+                <article class="tarjeta-tema borde-tristeza" data-categoria="adaptacion">
+                    <div>
+                        <figure class="miniatura-tema">
+                            <img src="img/tristeza.jpg" alt="Ilustración del Tema 3: La Tristeza">
+                            <figcaption>Gaceta UNAM, Tomo I, págs. 13–14</figcaption>
+                        </figure>
+                        <span class="etiqueta-pagina">Tema 3 • Págs. 13–14</span>
+                        <h4>La Tristeza</h4>
+                        <p>Procesamiento de pérdidas, neurobiología del llanto, función prosocial y estrategias de aceptación.</p>
+                    </div>
+                    <a href="tristeza.html" class="boton-link">Explorar Tristeza ➡</a>
+                </article>
+
+                <!-- TEMA 4: MIEDO -->
+                <article class="tarjeta-tema borde-miedo" data-categoria="alerta">
+                    <div>
+                        <figure class="miniatura-tema">
+                            <img src="img/miedo.jpg" alt="Ilustración del Tema 4: El Miedo">
+                            <figcaption>Gaceta UNAM, Tomo I, págs. 15–17</figcaption>
+                        </figure>
+                        <span class="etiqueta-pagina">Tema 4 • Págs. 15–17</span>
+                        <h4>El Miedo</h4>
+                        <p>Alarma de supervivencia, circuito tálamo-amígdala-hipotálamo, miedo vs. fobia y respiración profunda.</p>
+                    </div>
+                    <a href="miedo.html" class="boton-link">Explorar Miedo ➡</a>
+                </article>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>3. Mapa Didáctico de Navegación (10 Secciones)</h2>
+            <div class="mapa-didactico-grid">
+                <a href="index.html" class="paso-didactico"><span class="paso-numero">1</span> Inicio e Índice</a>
+                <a href="introduce.html" class="paso-didactico"><span class="paso-numero">2</span> Introducción</a>
+                <a href="enojo.html" class="paso-didactico"><span class="paso-numero">3</span> Tema 1: Enojo</a>
+                <a href="sorpresa.html" class="paso-didactico"><span class="paso-numero">4</span> Tema 2: Sorpresa</a>
+                <a href="tristeza.html" class="paso-didactico"><span class="paso-numero">5</span> Tema 3: Tristeza</a>
+                <a href="miedo.html" class="paso-didactico"><span class="paso-numero">6</span> Tema 4: Miedo</a>
+                <a href="conclusion.html" class="paso-didactico"><span class="paso-numero">7</span> Conclusión</a>
+                <a href="biblio.html" class="paso-didactico"><span class="paso-numero">8</span> Bibliografía</a>
+                <a href="opinion.html" class="paso-didactico"><span class="paso-numero">9</span> Opinión del Equipo</a>
+                <a href="formulario.html" class="paso-didactico"><span class="paso-numero">10</span> Formularios Web</a>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>4. Pista Sonora Ambiental de Bienvenida</h2>
+            <div class="contenedor-audio">
+                <strong>🎧 Escucha la pista ambiental introductoria del Diccionario de las Emociones:</strong><br>
+                <audio controls>
+                    <source src="audio/pista-emociones.mp3" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio HTML5.
+                </audio>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>5. Integrantes del Equipo 6 (5° A Programación)</h2>
+            <p>Haz clic en el nombre o enlace de cada integrante para visitar su blog personal:</p>
+            <div class="cuadricula-integrantes">
+                <div class="ficha-integrante">
+                    <div class="numero-integrante">1</div>
+                    <div class="datos-integrante">
+                        <h4><a href="https://jor-sx.blogspot.com/2026/12/presentacion-de-jorge-hola-mucho-gusto.html" target="_blank" rel="noopener" style="color: var(--color-primario); text-decoration: none;">Garcia Espitia Jorge Uriel 🔗</a></h4>
+                        <span>5° A • Programación • <a href="https://jor-sx.blogspot.com/2026/12/presentacion-de-jorge-hola-mucho-gusto.html" target="_blank" rel="noopener" style="color: var(--color-secundario); font-weight: 600;">Ver Blog</a></span>
+                    </div>
+                </div>
+
+                <div class="ficha-integrante">
+                    <div class="numero-integrante">2</div>
+                    <div class="datos-integrante">
+                        <h4><a href="https://ml15-mj.blogspot.com/2026/12/blog-proyecto.html" target="_blank" rel="noopener" style="color: var(--color-primario); text-decoration: none;">Gomez Bazan Ayumi Ariadna 🔗</a></h4>
+                        <span>5° A • Programación • <a href="https://ml15-mj.blogspot.com/2026/12/blog-proyecto.html" target="_blank" rel="noopener" style="color: var(--color-secundario); font-weight: 600;">Ver Blog</a></span>
+                    </div>
+                </div>
+
+                <div class="ficha-integrante">
+                    <div class="numero-integrante">3</div>
+                    <div class="datos-integrante">
+                        <h4><a href="https://unpocosobremi-giselle.blogspot.com/" target="_blank" rel="noopener" style="color: var(--color-primario); text-decoration: none;">Lira Pastrana Estrella Giselle 🔗</a></h4>
+                        <span>5° A • Programación • <a href="https://unpocosobremi-giselle.blogspot.com/" target="_blank" rel="noopener" style="color: var(--color-secundario); font-weight: 600;">Ver Blog</a></span>
+                    </div>
+                </div>
+
+                <div class="ficha-integrante">
+                    <div class="numero-integrante">4</div>
+                    <div class="datos-integrante">
+                        <h4><a href="https://robertoto-blog.blogspot.com/2026/11/mi-blog-personal.html?m=1" target="_blank" rel="noopener" style="color: var(--color-primario); text-decoration: none;">Marquez Mateo Yeshua Roberto 🔗</a></h4>
+                        <span>5° A • Programación • <a href="https://robertoto-blog.blogspot.com/2026/11/mi-blog-personal.html?m=1" target="_blank" rel="noopener" style="color: var(--color-secundario); font-weight: 600;">Ver Blog</a></span>
+                    </div>
+                </div>
+
+                <div class="ficha-integrante">
+                    <div class="numero-integrante">5</div>
+                    <div class="datos-integrante">
+                        <h4><a href="https://ml15-mj.blogspot.com/2026/12/mis-gustos-intereses-y-pasatiempos.html" target="_blank" rel="noopener" style="color: var(--color-primario); text-decoration: none;">Moncivais Lopez Julia (Melissa) 🔗</a></h4>
+                        <span>5° A • Programación • <a href="https://ml15-mj.blogspot.com/2026/12/mis-gustos-intereses-y-pasatiempos.html" target="_blank" rel="noopener" style="color: var(--color-secundario); font-weight: 600;">Ver Blog</a></span>
+                    </div>
+                </div>
+
+                <div class="ficha-integrante">
+                    <div class="numero-integrante">6</div>
+                    <div class="datos-integrante">
+                        <h4><a href="https://kea-18.blogspot.com/2026/12/a-mi-blog-personal-que-tal-mi-nombre-es.html" target="_blank" rel="noopener" style="color: var(--color-primario); text-decoration: none;">Ruiz Chavarria Keara Elienai 🔗</a></h4>
+                        <span>5° A • Programación • <a href="https://kea-18.blogspot.com/2026/12/a-mi-blog-personal-que-tal-mi-nombre-es.html" target="_blank" rel="noopener" style="color: var(--color-secundario); font-weight: 600;">Ver Blog</a></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>CETis No. 54 "Guadalupe Victoria"</strong> | Especialidad: Programación | Grupo: 5° A | Equipo 6</p>
+        <p>Módulo: Construye aplicaciones Web | Fuente documental: <em>Diccionario de las emociones (Tomo I)</em>, Gaceta UNAM, págs. 9–17.</p>
+    </footer>
+
+    <script>
+        function filtrarEmociones(categoria, botonActivo) {
+            const botones = document.querySelectorAll('.btn-filtro');
+            botones.forEach(btn => btn.classList.remove('activo-filtro'));
+            botonActivo.classList.add('activo-filtro');
+
+            const tarjetas = document.querySelectorAll('#contenedorTarjetas .tarjeta-tema');
+            tarjetas.forEach(tarjeta => {
+                if (categoria === 'todas' || tarjeta.getAttribute('data-categoria') ===
