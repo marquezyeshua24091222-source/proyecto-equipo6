@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario: El Enojo | Diccionario de las Emociones - Equipo 6</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="tema-enojo">
+
+    <header>
+        <div class="insignia-superior">
+            CETis No. 54 "Guadalupe Victoria" • Especialidad: Programación • Grupo: 5° A
+        </div>
+        <h1>Formulario de Evaluación: El Enojo</h1>
+        <div class="cintillo-movimiento">
+            Equipo 6 • Cuestionario sobre neurobiología y control del enojo • Tomo I UNAM (págs. 9–10)
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="introduce.html">Introducción</a></li>
+            <li><a href="enojo.html">1. Enojo</a></li>
+            <li><a href="sorpresa.html">2. Sorpresa</a></li>
+            <li><a href="tristeza.html">3. Tristeza</a></li>
+            <li><a href="miedo.html">4. Miedo</a></li>
+            <li><a href="conclusion.html">Conclusión</a></li>
+            <li><a href="biblio.html">Bibliografía</a></li>
+            <li><a href="opinion.html">Opinión</a></li>
+            <li><a href="formulario.html" class="activo">Formularios</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Cuestionario del Tema 1: El Enojo (pp. 9–10)</h2>
+            <p>
+                Completa este formulario dedicado al <strong>Enojo</strong>. Tus respuestas se enviarán directamente 
+                al panel y correo registrado por el <strong>Equipo 6</strong> mediante Formspree.
+            </p>
+
+            <form class="formulario-evaluacion" action="https://formspree.io/f/xqpbzdop" method="POST">
+                <input type="hidden" name="_subject" value="Formulario Tema 1: El Enojo - Equipo 6">
+                <input type="hidden" name="Emocion_Evaluada" value="1. El Enojo (págs. 9-10)">
+
+                <div class="bloque-dos-columnas" style="margin: 0 0 6px 0; gap: 18px;">
+                    <div class="campo-form" style="margin-bottom: 12px;">
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="Nombre" placeholder="Ej. Juan Pérez" required>
+                    </div>
+                    <div class="campo-form" style="margin-bottom: 12px;">
+                        <label for="correo">Correo electrónico:</label>
+                        <input type="email" id="correo" name="email" placeholder="correo@ejemplo.com" required>
+                    </div>
+                </div>
+
+                <div class="bloque-dos-columnas" style="margin: 0 0 6px 0; gap: 18px;">
+                    <div class="campo-form" style="margin-bottom: 12px;">
+                        <label for="grupo">Grupo o perfil (Docente / Estudiante):</label>
+                        <input type="text" id="grupo" name="Grupo_o_Perfil" placeholder="Ej. 5° A Programación / Docente" required>
+                    </div>
+                    <div class="campo-form" style="margin-bottom: 12px;">
+                        <label for="frecuencia">¿Con qué frecuencia sientes irritación o enojo en tu semana?</label>
+                        <select id="frecuencia" name="Frecuencia_Enojo" required>
+                            <option value="">-- Selecciona una opción --</option>
+                            <option value="Pocas veces">Pocas veces (1 a 2 veces por semana)</option>
+                            <option value="Moderada">Frecuencia moderada (3 a 4 veces por semana)</option>
+                            <option value="Frecuente">Muy frecuente (casi todos los días)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="campo-form">
+                    <label for="pregunta1">1. ¿En cuántos milisegundos detecta el cerebro que algo está "mal" o nos molesta?</label>
+                    <select id="pregunta1" name="Pregunta_1_Cerebro" required>
+                        <option value="">-- Elige tu respuesta --</option>
+                        <option value="300 milisegundos">300 milisegundos</option>
+                        <option value="10 segundos">10 segundos</option>
+                        <option value="5 minutos">5 minutos</option>
+                    </select>
+                </div>
+
+                <div class="campo-form">
+                    <label for="pregunta2">2. ¿Cuánto tiempo tarda en disminuir la noradrenalina para recuperar la razón tras un enojo fuerte?</label>
+                    <select id="pregunta2" name="Pregunta_2_Duracion" required>
+                        <option value="">-- Elige tu respuesta --</option>
+                        <option value="Entre 25 y 30 minutos">Entre 25 y 30 minutos</option>
+                        <option value="1 minuto">1 minuto</option>
+                        <option value="12 horas">12 horas</option>
+                    </select>
+                </div>
+
+                <div class="campo-form">
+                    <label>3. ¿Qué factores suelen detonar más tu enojo? (Marca los que apliquen):</label>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 8px;">
+                        <label style="background: #ffffff; padding: 10px 14px; border-radius: 10px; border: 1px solid #cbd5e1; font-weight: normal; color: #1e293b; cursor: pointer;">
+                            <input type="checkbox" name="Detonantes" value="Faltas de respeto o injusticias"> Faltas de respeto o injusticias
+                        </label>
+                        <label style="background: #ffffff; padding: 10px 14px; border-radius: 10px; border: 1px solid #cbd5e1; font-weight: normal; color: #1e293b; cursor: pointer;">
+                            <input type="checkbox" name="Detonantes" value="Impuntualidad o tráfico"> Impuntualidad o tráfico
+                        </label>
+                        <label style="background: #ffffff; padding: 10px 14px; border-radius: 10px; border: 1px solid #cbd5e1; font-weight: normal; color: #1e293b; cursor: pointer;">
+                            <input type="checkbox" name="Detonantes" value="Frustración por metas bloqueadas"> Frustración por metas bloqueadas
+                        </label>
+                        <label style="background: #ffffff; padding: 10px 14px; border-radius: 10px; border: 1px solid #cbd5e1; font-weight: normal; color: #1e293b; cursor: pointer;">
+                            <input type="checkbox" name="Detonantes" value="Falta de sueño o estrés"> Falta de sueño o cansancio
+                        </label>
+                    </div>
+                </div>
+
+                <div class="campo-form">
+                    <label for="estrategia">4. Describe cómo aplicas el autocontrol cuando sientes que vas a perder la calma:</label>
+                    <textarea id="estrategia" name="Estrategia_Autocontrol" rows="3" placeholder="Escribe tu respuesta aquí..." required></textarea>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                    <button type="submit" class="btn-enviar">📨 Enviar Formulario del Enojo</button>
+                    <button type="reset" class="btn-filtro">Limpiar Campos</button>
+                </div>
+            </form>
+        </section>
+
+        <div class="apartado-regreso-indice">
+            <h3>Navegación de Formularios y Contenido</h3>
+            <p>Regresa al tema del Enojo o avanza al formulario de la Sorpresa:</p>
+            <a href="enojo.html" class="boton-regresar-indice" style="margin-right: 10px;">⬅ Volver a Tema 1: Enojo</a>
+            <a href="form-sorpresa.html" class="boton-regresar-indice">Ir a Formulario: Sorpresa ➡</a>
+        </div>
+    </main>
+
+    <footer>
+        <p><strong>CETis
